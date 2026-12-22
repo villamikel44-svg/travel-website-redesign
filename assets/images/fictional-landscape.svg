@@ -1,0 +1,4 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1067" role="img" aria-label="Abstract fictional travel illustration">
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#d9c9ae"/><stop offset="1" stop-color="#7e9582"/></linearGradient><linearGradient id="sea" x2="0" y2="1"><stop stop-color="#718d88"/><stop offset="1" stop-color="#314b47"/></linearGradient></defs>
+  <rect width="1600" height="1067" fill="url(#sky)"/><circle cx="1200" cy="240" r="105" fill="#f0dfb8" opacity=".8"/><path d="M0 580 330 300l250 260 290-340 300 340 220-210 210 220v497H0Z" fill="#66766a"/><path d="M0 690q300-100 600 0t600 0 400 0v377H0Z" fill="url(#sea)"/><path d="M0 790q350-85 700 0t900 0" fill="none" stroke="#d9c9ae" stroke-width="8" opacity=".55"/>
+</svg>

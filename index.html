@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10151a">
+  <meta name="description" content="Atlas Journeys — viaggi su misura e storie dal mondo, con Alex Morgan (fictional).">
+  <title>Atlas Journeys — Il mondo è la tua prossima storia</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/fictional-landscape.svg">
+  <link rel="preload" as="image" href="assets/images/santorini.webp" fetchpriority="high">
+  <link rel="stylesheet" href="style.css">
+  <script src="translations.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenuto">Vai al contenuto</a>
+
+  <header class="site-header">
+    <a class="brand" href="#inizio" aria-label="Atlas Journeys, Home"><span class="portfolio-brand">ATLAS / JOURNEYS</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigazione"><span></span><span></span><span class="sr-only">Apri il menu</span></button>
+    <nav class="glass-nav" id="navigazione" aria-label="Navigazione principale">
+      <a class="nav-link is-current" href="#inizio">Home</a>
+      <a class="nav-link" href="#avventure">Le mie avventure</a>
+      <a class="nav-link" href="#storia">La mia storia</a>
+      <a class="nav-link" href="#viaggio">Crea il tuo viaggio</a>
+      <a class="nav-link" href="#gruppi">Viaggi di gruppo</a>
+      <a class="nav-link nav-contact" href="#contatti">Contatti</a>
+      <div class="language-picker">
+        <button class="language-trigger" type="button" aria-expanded="false" aria-controls="language-menu" aria-haspopup="listbox" aria-label="Seleziona la lingua del sito">
+          <svg class="language-globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c-5 3-5 15 0 18M12 3c5 3 5 15 0 18"></path></svg>
+          <span class="language-current-flag flag flag-it" aria-hidden="true"></span>
+          <span class="language-current-code">IT</span>
+          <svg class="language-chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="m2 4 4 4 4-4"></path></svg>
+        </button>
+        <div class="language-menu" id="language-menu" role="listbox" aria-label="Seleziona la lingua del sito">
+          <button class="language-option" type="button" role="option" data-language="it" aria-selected="true" aria-label="Italiano">
+            <span class="flag flag-it" aria-hidden="true"></span><span class="language-option-name">Italiano</span><span class="language-option-code">IT</span><span class="language-check" aria-hidden="true">✓</span>
+          </button>
+          <button class="language-option" type="button" role="option" data-language="en" aria-selected="false" aria-label="English">
+            <span class="flag flag-en" aria-hidden="true"></span><span class="language-option-name">English</span><span class="language-option-code">EN</span><span class="language-check" aria-hidden="true">✓</span>
+          </button>
+          <button class="language-option" type="button" role="option" data-language="es" aria-selected="false" aria-label="Español">
+            <span class="flag flag-es" aria-hidden="true"></span><span class="language-option-name">Español</span><span class="language-option-code">ES</span><span class="language-check" aria-hidden="true">✓</span>
+          </button>
+        </div>
+      </div>
+    </nav>
+    <span class="header-social portfolio-demo-label">FICTIONAL DEMO</span>
+  </header>
+
+  <main id="contenuto">
+  <section class="hero" id="inizio" aria-labelledby="hero-title">
+    <div class="hero-media" aria-hidden="true">
+      <img class="hero-photo is-active" src="assets/images/santorini.webp" alt="" fetchpriority="high">
+      <img class="hero-photo" src="assets/images/santorini.webp" alt="" loading="eager">
+      <span class="hero-grain"></span>
+    </div>
+    <div class="hero-shade" aria-hidden="true"></div>
+
+      <div class="hero-stage">
+        <div class="hero-copy" aria-live="polite" aria-atomic="true">
+          <p class="hero-kicker"><span class="kicker-line"></span><span id="slide-region">Grecia · Cicladi</span><span class="kicker-separator"></span><span class="kicker-copy">Un viaggio alla volta</span></p>
+          <h1 id="hero-title"><span id="title-line-one">IL BLU HA</span><span id="title-line-two">UN ALTRO</span><span id="title-line-three">NOME.</span></h1>
+          <p class="hero-description" id="hero-description">Case bianche, mare aperto, l’ultimo sole sull’Egeo. Ogni destinazione può diventare il tuo racconto personale.</p>
+          <a class="hero-cta" href="#contatti">
+            <span>Scopri il tuo viaggio</span><span class="cta-icon" aria-hidden="true">↗</span>
+          </a>
+          <span class="hero-caption">Atlas Journeys <i>·</i> <span class="caption-copy">Viaggi su misura</span></span>
+        </div>
+
+        <div class="destination-showcase" aria-label="Scegli una destinazione d’ispirazione">
+          <button class="destination-card destination-feature" type="button" data-card="0" aria-label="Esplora Giappone">
+            <img src="assets/images/giappone.webp" alt="Lanterne illuminate a Kyoto" width="627" height="418" loading="eager">
+            <span class="card-glass"><span class="card-overline">Prossimo orizzonte</span><strong>Giappone</strong><span class="card-locale">Kyoto · Giappone</span><span class="card-arrow" aria-hidden="true">↗</span></span>
+          </button>
+          <button class="destination-card destination-small" type="button" data-card="1" aria-label="Esplora Indonesia">
+            <img src="assets/images/indonesia.webp" alt="Risaie terrazzate e palme a Bali" width="627" height="418" loading="eager">
+            <span class="card-glass"><span class="card-overline">02 / 05</span><strong>Indonesia</strong><span class="card-arrow" aria-hidden="true">↗</span></span>
+          </button>
+          <button class="destination-card destination-small" type="button" data-card="2" aria-label="Esplora Islanda">
+            <img src="assets/images/islanda.webp" alt="Cascata tra rocce e muschio in Islanda" width="627" height="418" loading="eager">
+            <span class="card-glass"><span class="card-overline">03 / 05</span><strong>Islanda</strong><span class="card-arrow" aria-hidden="true">↗</span></span>
+          </button>
+        </div>
+      </div>
+
+      <aside class="hero-side-label" aria-hidden="true"><span class="side-title">Destinazioni d’ispirazione</span><i></i><span class="side-note">Non sono partenze in programma</span></aside>
+      <nav class="slide-rail" aria-label="Seleziona una destinazione">
+        <button type="button" data-slide="0" aria-label="Mostra Santorini" aria-current="true">01</button>
+        <button type="button" data-slide="1" aria-label="Mostra Giappone">02</button>
+        <button type="button" data-slide="2" aria-label="Mostra Indonesia">03</button>
+        <button type="button" data-slide="3" aria-label="Mostra Islanda">04</button>
+        <button type="button" data-slide="4" aria-label="Mostra Dolomiti">05</button>
+      </nav>
+      <div class="hero-bottom">
+        <button class="autoplay-toggle" type="button" aria-pressed="false"><span class="pause-glyph" aria-hidden="true">Ⅱ</span><span class="play-glyph" aria-hidden="true">▶</span><span class="autoplay-label">Pausa</span></button>
+        <div class="slide-counter" aria-live="polite"><span id="current-slide">01</span><i aria-hidden="true">/</i><span>05</span></div>
+        <a class="scroll-cue" href="#storia"><span>Scorri per esplorare</span><span class="scroll-line" aria-hidden="true"></span></a>
+        <div class="progress-track" aria-hidden="true"><span id="progress-bar"></span></div>
+      </div>
+  </section>
+
+
+  <section class="story-section section-light" id="storia" aria-labelledby="story-title">
+    <div class="story-photo-wrap reveal"><img class="story-photo" src="assets/images/indonesia.webp" alt="Paesaggio di risaie terrazzate a Bali" width="627" height="418" loading="lazy"><div class="story-photo-stamp">Il mondo<br>in un’altra<br>prospettiva.</div><span class="image-credit">Immagine generata con IA · Bali</span></div>
+    <div class="story-copy reveal"><p class="section-kicker"><span>01</span> LA MIA STORIA</p><h2 id="story-title">PIACERE,<br>SONO <em>Alex Morgan (fictional).</em></h2><p class="story-lead">Il viaggio comincia dall’ascolto: dei tuoi desideri, del tuo modo di essere, di ciò che vuoi portare con te.</p><p>Sono una travel designer certificata e il mio obiettivo è creare viaggi su misura che rispecchino davvero chi sei. Ogni itinerario nasce dall’ascolto attento dei tuoi desideri e si trasforma in un’esperienza autentica, curata in ogni dettaglio.</p><a class="arrow-link" href="#storia">Scopri la mia storia <span aria-hidden="true">↗</span></a></div>
+    <span class="section-ghost" aria-hidden="true">Alex Morgan (fictional)</span>
+  </section>
+
+  <section class="inspiration-section" id="avventure" aria-labelledby="inspiration-title">
+    <div class="inspiration-head reveal"><div><p class="section-kicker section-kicker-light"><span>02</span> IL MONDO, DA VICINO</p><h2 id="inspiration-title">OGNI LUOGO<br><em>UNA STORIA.</em></h2></div><p>Luoghi d’ispirazione, scelti per immaginare il prossimo viaggio. Le destinazioni qui mostrate non sono partenze in programma.</p></div>
+    <div class="inspiration-grid">
+      <button class="inspiration-card inspiration-large reveal" type="button" data-destination="0" aria-label="Scopri l’ispirazione Santorini"><img src="assets/images/santorini.webp" alt="Cupole blu di Santorini affacciate sul mare" width="627" height="418" loading="lazy"><span class="inspiration-shade"></span><span class="inspiration-index">01 <i>/ 05</i></span><span class="inspiration-name">Santorini</span><span class="inspiration-place">Grecia · Isole Cicladi</span><span class="inspiration-action">Lasciati ispirare <i aria-hidden="true">↗</i></span></button>
+      <button class="inspiration-card reveal" type="button" data-destination="1" aria-label="Scopri l’ispirazione Giappone"><img src="assets/images/giappone.webp" alt="Lanterne accese per le strade di Kyoto" width="627" height="418" loading="lazy"><span class="inspiration-shade"></span><span class="inspiration-index">02 <i>/ 05</i></span><span class="inspiration-name">Giappone</span><span class="inspiration-place">Kyoto · Giappone</span><span class="inspiration-action">Lasciati ispirare <i aria-hidden="true">↗</i></span></button>
+      <button class="inspiration-card reveal" type="button" data-destination="2" aria-label="Scopri l’ispirazione Indonesia"><img src="assets/images/indonesia.webp" alt="Terrazze verdi a Bali, Indonesia" width="627" height="418" loading="lazy"><span class="inspiration-shade"></span><span class="inspiration-index">03 <i>/ 05</i></span><span class="inspiration-name">Indonesia</span><span class="inspiration-place">Bali · Indonesia</span><span class="inspiration-action">Lasciati ispirare <i aria-hidden="true">↗</i></span></button>
+      <button class="inspiration-card reveal" type="button" data-destination="3" aria-label="Scopri l’ispirazione Islanda"><img src="assets/images/islanda.webp" alt="Cascata islandese in un paesaggio verde" width="627" height="418" loading="lazy"><span class="inspiration-shade"></span><span class="inspiration-index">04 <i>/ 05</i></span><span class="inspiration-name">Islanda</span><span class="inspiration-place">Islanda</span><span class="inspiration-action">Lasciati ispirare <i aria-hidden="true">↗</i></span></button>
+      <button class="inspiration-card reveal" type="button" data-destination="4" aria-label="Scopri l’ispirazione Dolomiti"><img src="assets/images/dolomiti.webp" alt="Cime delle Dolomiti al tramonto" width="627" height="418" loading="lazy"><span class="inspiration-shade"></span><span class="inspiration-index">05 <i>/ 05</i></span><span class="inspiration-name">Dolomiti</span><span class="inspiration-place">Alpi · Italia</span><span class="inspiration-action">Lasciati ispirare <i aria-hidden="true">↗</i></span></button>
+    </div>
+  </section>
+
+  <section class="tailor-section" id="viaggio" aria-labelledby="tailor-title">
+    <div class="tailor-photo reveal"><img src="assets/images/cicladi.webp" alt="Il mare delle Cicladi al tramonto" width="627" height="418" loading="lazy"><span class="tailor-photo-label">Il tuo viaggio comincia da un’idea</span></div>
+    <div class="tailor-copy reveal"><p class="section-kicker"><span>03</span> CREALO INTORNO A TE</p><h2 id="tailor-title">IL TUO<br>VIAGGIO.<br><em>LA TUA STORIA.</em></h2><p class="tailor-lead">Ogni viaggio è unico, proprio come te.</p><p>Con il servizio Crea il tuo viaggio, grazie alla mia esperienza di travel design, posso creare itinerari personalizzati che rispecchino i tuoi desideri e il tuo stile di viaggio.</p><a class="light-cta" href="#contatti">Raccontami il tuo viaggio <span aria-hidden="true">↗</span></a></div>
+  </section>
+
+  <section class="services-section section-light" aria-labelledby="services-title">
+    <div class="services-heading reveal"><p class="section-kicker"><span>04</span> DALL’IDEA ALLA PARTENZA</p><h2 id="services-title">CURA DI OGNI<br><em>DETTAGLIO.</em></h2><p class="services-intro">Sono una travel designer certificata. Lavoro con il supporto di una direzione tecnica abilitata, dalla progettazione alla realizzazione del tuo viaggio.</p></div>
+    <div class="services-list">
+      <article class="service-row reveal"><span class="service-icon" aria-hidden="true">✳</span><h3>Consulenza personalizzata</h3><p>Analisi delle esigenze, preferenze e budget; consigli su destinazioni meno conosciute o esperienze particolari.</p><span class="service-num">01</span></article>
+      <article class="service-row reveal"><span class="service-icon" aria-hidden="true">↗</span><h3>Ricerca &amp; prenotazione</h3><p>Prenotazione di voli, hotel, appartamenti o sistemazioni uniche e organizzazione di trasporti locali.</p><span class="service-num">02</span></article>
+      <article class="service-row reveal"><span class="service-icon" aria-hidden="true">⌁</span><h3>Pianificazione attività</h3><p>Creazione di esperienze uniche, dalle degustazioni ai soggiorni in location autentiche, lontane dal turismo di massa.</p><span class="service-num">03</span></article>
+      <article class="service-row reveal"><span class="service-icon" aria-hidden="true">✧</span><h3>Supporto attivo</h3><p>Supporto durante il viaggio per eventuali problemi, modifiche dell’itinerario o cancellazioni.</p><span class="service-num">04</span></article>
+    </div>
+  </section>
+
+  <section class="group-section" id="gruppi" aria-labelledby="group-title">
+    <div class="group-image reveal"><img src="assets/images/dolomiti.webp" alt="Paesaggio montano delle Dolomiti" width="627" height="418" loading="lazy"><span class="group-image-stamp">PARTIRE<br>INSIEME</span></div>
+    <div class="group-copy reveal"><p class="section-kicker section-kicker-light"><span>05</span> CONDIVIDI LA STRADA</p><h2 id="group-title">VIAGGI<br>DI <em>GRUPPO.</em></h2><p>Scopri la pagina dedicata ai viaggi di gruppo Atlas Journeys.</p><a class="light-cta" href="#gruppi">Vai ai viaggi di gruppo <span aria-hidden="true">↗</span></a></div>
+  </section>
+
+  <section class="testimonials-section section-light" aria-labelledby="testimonials-title">
+    <div class="testimonial-heading reveal"><div><p class="section-kicker"><span>06</span> STORIE VISSUTE</p><h2 id="testimonials-title">PAROLE IN<br><em>VIAGGIO.</em></h2></div><div class="testimonial-controls"><button type="button" class="testimonial-prev" aria-label="Testimonianza precedente">←</button><span class="testimonial-count"><span id="testimonial-current">01</span> / 05</span><button type="button" class="testimonial-next" aria-label="Testimonianza successiva">→</button></div></div>
+    <div class="testimonial-window" aria-live="polite"><div class="testimonial-track">
+      <article class="testimonial-slide is-active"><span class="quote-mark" aria-hidden="true">“</span><p class="testimonial-title">Sample itinerary</p><blockquote>Fictional portfolio copy: a thoughtful route, flexible pacing, and clear planning from start to finish.</blockquote><p class="testimonial-author">Fictional traveller 01</p></article>
+      <article class="testimonial-slide"><span class="quote-mark" aria-hidden="true">“</span><p class="testimonial-title">Sample itinerary</p><blockquote>Fictional portfolio copy: a thoughtful route, flexible pacing, and clear planning from start to finish.</blockquote><p class="testimonial-author">Fictional traveller 02</p></article>
+      <article class="testimonial-slide"><span class="quote-mark" aria-hidden="true">“</span><p class="testimonial-title">Sample itinerary</p><blockquote>Fictional portfolio copy: a thoughtful route, flexible pacing, and clear planning from start to finish.</blockquote><p class="testimonial-author">Fictional traveller 03</p></article>
+      <article class="testimonial-slide"><span class="quote-mark" aria-hidden="true">“</span><p class="testimonial-title">Sample itinerary</p><blockquote>Fictional portfolio copy: a thoughtful route, flexible pacing, and clear planning from start to finish.</blockquote><p class="testimonial-author">Fictional traveller 04</p></article>
+      <article class="testimonial-slide"><span class="quote-mark" aria-hidden="true">“</span><p class="testimonial-title">Sample itinerary</p><blockquote>Fictional portfolio copy: a thoughtful route, flexible pacing, and clear planning from start to finish.</blockquote><p class="testimonial-author">Fictional traveller 05</p></article>
+    </div></div>
+  </section>
+
+  <section class="newsletter-section" aria-labelledby="newsletter-title"><div class="newsletter-photo"><img src="assets/images/islanda.webp" alt="Acqua e cascate in un paesaggio d’Islanda" width="627" height="418" loading="lazy"></div><div class="newsletter-copy reveal"><p class="section-kicker section-kicker-light"><span>07</span> NEWSLETTER · I MIEI SOCIAL</p><h2 id="newsletter-title">IL MONDO<br>NON FINISCE<br><em>QUI.</em></h2><p>Seguimi sui social per scoprire le mie avventure e lasciarti ispirare. La newsletter ti aspetta sul sito Atlas Journeys.</p><p class="portfolio-demo-label">Sample social links omitted.</p><a class="newsletter-link" href="#inizio">Demo newsletter section <span aria-hidden="true">↗</span></a></div></section>
+
+  <section class="contact-section section-light" id="contatti" aria-labelledby="contact-title"><p class="section-kicker reveal"><span>08</span> IL PROSSIMO CAPITOLO È TUO</p><h2 id="contact-title" class="reveal">DA DOVE<br><em>PARTIAMO?</em></h2><a class="contact-cta reveal" href="#contatti">Parliamo del tuo viaggio <span aria-hidden="true">↗</span></a><span class="contact-orbit" aria-hidden="true"></span></section>
+
+  </main>
+
+  <footer class="site-footer"><div class="footer-main"><a class="brand footer-brand" href="#inizio"><span class="portfolio-brand">ATLAS / JOURNEYS</span></a><p class="footer-motto">Ogni destinazione<br>diventa il tuo racconto.</p><nav class="footer-nav" aria-label="Navigazione footer"><a href="#avventure">Le mie avventure</a><a href="#storia">La mia storia</a><a href="#contatti">Crea il tuo viaggio</a><a href="#gruppi">Viaggi di gruppo</a></nav><div class="footer-follow"><span>DEMO CONTENT</span></div></div><div class="footer-bottom"><span>© Atlas Journeys · Demo con immagini IA.</span><span>Direzione tecnica a cura di <a href="#contatti">Sample technical partner</a></span><a href="#contatti">Privacy Policy</a></div></footer>
+</body>
+</html>
+
+
+
+
